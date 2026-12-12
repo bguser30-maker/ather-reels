@@ -140,3 +140,40 @@ zoom-throughs, dips-to-black, bloom-morphs, and "shrink into light" exits. Repro
 - **Endcard**: doc floods with a `mix-blend-mode:screen` wash, shrinks, sparkle pops to ~1.6 then settles — no rings
   (rings at that size read as a bullseye).
 - Render cost on this phone: 413 frames ≈ 246s at 1280×720 (`--disable-gpu`, one worker).
+
+## v4 — WHITE GRADIENT + AE TRANSITION DOCTRINE (2026-12-12, owner-approved)
+
+Owner verdict on v3: "transitions look Made by AI" → research + rewrite. Owner answered "all white"
+for the re-skin and asked for the Ather logo endcard.
+
+### White-gradient rule (owner directive)
+- Whole reel on white gradient: `#ffffff → #f3f5fa → #e7ebf4`, faint cobalt bloom, blue-gray dot grid.
+- Ink text `#14161d`, cobalt `#2B4EFF`, doc = white paper panel with ink body and soft shadow.
+- Consequences to remember: a white flash is invisible on white — the cut punch comes from the hard cut
+  itself plus a SOFT blue radial bloom (never a hard rounded-rect flash; it leaves a gray ghost).
+
+### AE transition grammar (what makes it read human, not AI)
+1. **Speed peaks through the cut.** Clip A accelerates into the edit; clip B arrives at ~0.55 scale and
+   zooms out to 1.0. The eye reads one continuous camera push. (AE: speed graph peaks exactly on the cut.)
+2. **No dissolves.** Never fade a scene or its elements in/out. Elements are carried by the zoom; the cut
+   hides inside the motion. Opacity snaps in <= 2 frames when unavoidable.
+3. **Punch-in entries.** The document starts at 0.62 and slams to 1.05 (expo.out) then settles to 1.0
+   (owner's exact note: "the document one zooms in"). Pill arrives 0.55→1.0 expo.out.
+4. **Exit toward camera.** Doc floods blue and scales 1.0→1.32 (expo.in), sparkle pops 0.35→1.65 expo.out.
+5. **Shutter motion blur in post.** `scripts/mblur.py` blends each frame with its two predecessors
+   (0.15/0.30/0.55) inside tight transition windows (~10–20 frames each). Real smear, no CSS blur cost.
+6. **Camera impacts at every landing** (3–6px shake over ~0.3s) + continuous low-amplitude drift.
+
+### Timeline skeleton (reference-locked)
+- 413 frames @30fps = 13.7667s. Only hard cut: 2.17s (A→B).
+- B→C 3.93 (B zoom peaks at 2.35 → C 0.55→1.0) · C→D 8.35 (dive 2.7 expo.in → pill 0.55→1.0)
+- D→E 10.52 (pill punches up 1.2 → doc 0.62→1.05) · E→F 11.78 (doc 1.32 expo.in → sparkle 1.65)
+- Endcard: white gradient + Ather sparkle + "Ather Desk" typed.
+
+### Render/deliver pipeline
+```
+rm -rf frames && mkdir frames
+setsid nohup bash render-gemini.sh >/dev/null 2>&1 < /dev/null &   # render → mblur → mux
+# poll logs/render.log; deliver: cp to phone, chmod 666, sync, md5 both ends
+```
+413 frames ≈ 4–5 min on this phone (one chromium worker, no blur, snapshots first).
