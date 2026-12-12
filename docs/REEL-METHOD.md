@@ -123,3 +123,20 @@ zoom-throughs, dips-to-black, bloom-morphs, and "shrink into light" exits. Repro
 - 2026-12-12 · `filter: blur(90px)` on large elements costs ~4s/frame. Radial gradients only.
 - 2026-12-12 · Zooming a scene requires a stable `transform-origin` decided at build time; changing
   origin later re-renders all earlier frames around the new origin. Put the zoom on an inner wrapper.
+
+## v3 — reference transition mechanics (2026-12-12)
+
+- **A→B is the only hard cut** (2.17s). Everything else is a morph: dip-to-black 1–2 frames (B→C), zoom-through
+  into the CTA (C→D), white bloom swap → pill, pill shrink → doc grows from center, doc floods blue → shrinks →
+  sparkle bloom → wordmark. Build transitions as *elements changing state*, never as scene swaps.
+- **Zoom-through**: put the camera zoom on an inner wrapper (`.chatzoom`) with an explicit `transform-origin` at the
+  target button's center. Changing origin later re-renders earlier frames around the new origin — set it once in CSS.
+- **White bloom seam**: a white rounded bar is the cheat that hides a scene swap. Fade the zoomed button's LABEL out
+  ~0.2s before the bloom (a giant 2x label ghost bleeding under the bloom looks broken); keep the blue surface.
+- **Bloom must be opaque at the impact frame** — fading it too early leaves a gray slab (white at 0.7 alpha over
+  navy reads gray). Hold alpha 1 until the impact frame, then fade in ~0.12s.
+- **Pill → document**: shrink the pill to ~0.24 while growing the doc from `scale:0.22` in 0.22s; same center,
+  overlapping so nothing "appears", it converts.
+- **Endcard**: doc floods with a `mix-blend-mode:screen` wash, shrinks, sparkle pops to ~1.6 then settles — no rings
+  (rings at that size read as a bullseye).
+- Render cost on this phone: 413 frames ≈ 246s at 1280×720 (`--disable-gpu`, one worker).
