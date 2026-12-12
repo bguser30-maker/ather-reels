@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1280,height=720">
+<title>Ather Desk — Gemini-style reel</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- shared sparkle gradient -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="sparkGrad" cx="50%" cy="50%" r="58%">
+      <stop offset="0%"  stop-color="#ffffff"/>
+      <stop offset="18%" stop-color="#e4ecff"/>
+      <stop offset="44%" stop-color="#93aaff"/>
+      <stop offset="72%" stop-color="#3d63ff"/>
+      <stop offset="100%" stop-color="#2B4EFF"/>
+    </radialGradient>
+  </defs>
+</svg>
+
+<div id="stage">
+  <div id="bg">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+    <span class="grain"></span>
+  </div>
+
+  <!-- A · white brand typing -->
+  <section id="sA" class="scene" style="opacity:1;visibility:visible">
+    <div class="bloomflash" id="aBloom"></div>
+    <div class="brand-lock">
+      <span class="spark" id="aSpark"><span class="ring r1"></span><span class="ring r2"></span>
+        <svg viewBox="0 0 100 100"><path d="M50 2 C53.4 27.5 72.5 46.6 98 50 C72.5 53.4 53.4 72.5 50 98 C46.6 72.5 27.5 53.4 2 50 C27.5 46.6 46.6 27.5 50 2 Z" fill="url(#sparkGrad)"/></svg>
+      </span>
+      <span class="brand-word">
+        <span class="tw" id="aWord1" data-type="Ather"></span><span class="tw rest" id="aWord2" data-type="Desk"></span><i class="caret" id="aCaret"></i>
+      </span>
+    </div>
+  </section>
+
+  <!-- B · dark dot letter + wordmark -->
+  <section id="sB" class="scene">
+    <canvas id="dotA" width="1280" height="720"></canvas>
+    <div class="wordshadow"></div>
+    <div class="dark-lock">
+      <span class="spark" id="bSpark"><span class="ring r1"></span><span class="ring r2"></span>
+        <svg viewBox="0 0 100 100"><path d="M50 2 C53.4 27.5 72.5 46.6 98 50 C72.5 53.4 53.4 72.5 50 98 C46.6 72.5 27.5 53.4 2 50 C27.5 46.6 46.6 27.5 50 2 Z" fill="url(#sparkGrad)"/></svg>
+      </span>
+      <span class="dark-word" id="bWord" data-type="Ather Desk"></span>
+    </div>
+  </section>
+
+  <!-- C · chat -->
+  <section id="sC" class="scene">
+    <div class="chat">
+      <div class="greet"><span class="spark" id="cSpark"><span class="ring r1"></span><span class="ring r2"></span>
+        <svg viewBox="0 0 100 100"><path d="M50 2 C53.4 27.5 72.5 46.6 98 50 C72.5 53.4 53.4 72.5 50 98 C46.6 72.5 27.5 53.4 2 50 C27.5 46.6 46.6 27.5 50 2 Z" fill="url(#sparkGrad)"/></svg>
+      </span><span id="cHi">Hi there</span></div>
+      <h1 class="ask" id="cAsk">Where should we start?</h1>
+
+      <div class="inputbar" id="cInput">
+        <div class="ibar-base" id="cBase">
+          <span class="ib-text">Ask Ather Desk</span>
+          <span class="ib-tools"><span class="plus">+</span><span class="toolslbl">Tools</span><span class="tdot"></span></span>
+        </div>
+        <div class="ibar-glow" id="cGlow"><span>Open workspace</span></div>
+      </div>
+
+      <div class="chips" id="cChips">
+        <span class="chip"><span class="ci"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 1.5 L9.3 6.7 L14.5 8 L9.3 9.3 L8 14.5 L6.7 9.3 L1.5 8 L6.7 6.7 Z" fill="currentColor" stroke="none"/></svg></span>Plan a feature</span>
+        <span class="chip"><span class="ci"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 5h8M2 8h12M2 11h6"/><path d="M12.5 3.5v3M11 5h3" stroke-width="1.3"/></svg></span>Review a diff</span>
+        <span class="chip"><span class="ci"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2.5 8.5l3.4 3.4L13.5 4.3"/></svg></span>Write tests</span>
+        <span class="chip"><span class="ci"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12L12 4M6 4h6v6"/></svg></span>Ship a fix</span>
+        <span class="chip"><span class="ci"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13l1-3.2 7.2-7.2a1.4 1.4 0 012 2L6 11.8 3 13z"/></svg></span>Write anything</span>
+      </div>
+
+      <div class="docicon" id="cDoc">
+        <svg viewBox="0 0 56 70"><rect x="6" y="2" width="44" height="66" rx="7" fill="#6F8BFF"/><rect x="14" y="14" width="28" height="4" rx="2" fill="#fff" opacity=".92"/><rect x="14" y="25" width="20" height="4" rx="2" fill="#fff" opacity=".8"/><rect x="14" y="36" width="28" height="4" rx="2" fill="#fff" opacity=".92"/><rect x="14" y="47" width="16" height="4" rx="2" fill="#fff" opacity=".8"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- D · working pill -->
+  <section id="sD" class="scene">
+    <div class="glowbg"></div>
+    <div class="analyzing" id="dPill"><span class="spinner"></span><span>Working...</span></div>
+  </section>
+
+  <!-- E · document panel -->
+  <section id="sE" class="scene">
+    <div class="doc" id="eDoc">
+      <div class="doc-inner" id="eDocInner">
+        <h2 class="doc-title">Ather Desk — Ship Plan v2</h2>
+
+        <h3>Overview</h3>
+        <p>The purpose of this plan is to take Ather Desk from a working core to a shipped product. The focus is on one continuous workspace: read the project, run the thread, and verify the work without losing context.</p>
+        <p>Our strategy centers on short, verifiable slices. Every phase ends with evidence — a build, a test run, or a diff a human can read. No phase is called done because the code was written.</p>
+
+        <h3>Goals</h3>
+        <p>The primary objective is a single desk where a builder can plan, build, and ship an idea without handoff. Context from every decision stays attached to the project instead of living in someone's head.</p>
+        <p>Success is measured by time from idea to shipped diff, and by how little context is lost along the way. The first four weeks set the baseline.</p>
+
+        <h3>Target workflow</h3>
+        <p>Open a project, describe the next move, and let the desk shape a plan. Approve the plan, run the thread, and verify the result against the original goal before anything ships.</p>
+        <p>Every action leaves a trace: what was tried, what passed, and what is still open. The desk stays honest even when the work is unfinished.</p>
+
+        <h3>Competitive position</h3>
+        <p>The product is positioned as a focused alternative to scattered tooling. Instead of ten tabs and a lost thread, one desk holds the plan, the build, and the receipt.</p>
+        <p>Messaging will focus on clarity, speed, and a distraction-free workspace that keeps the whole job in view.</p>
+
+        <h3>Verification</h3>
+        <p>Each phase is gated on real evidence: a green test run, a successful build, and a readable diff. Anything unverified stays flagged until it is proven.</p>
+        <p>Ship only what can be shown. The desk never claims done without a receipt.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- F · endcard -->
+  <section id="sF" class="scene">
+    <div class="fbloom" id="fBloom"></div>
+    <div class="end-lock">
+      <span class="spark" id="fSpark"><span class="ring r1"></span><span class="ring r2"></span>
+        <svg viewBox="0 0 100 100"><path d="M50 2 C53.4 27.5 72.5 46.6 98 50 C72.5 53.4 53.4 72.5 50 98 C46.6 72.5 27.5 53.4 2 50 C27.5 46.6 46.6 27.5 50 2 Z" fill="url(#sparkGrad)"/></svg>
+      </span>
+      <span class="end-word" id="fWord" data-type="Ather Desk"></span>
+    </div>
+  </section>
+</div>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script>
+  window.__timelines = window.__timelines || {};
+  window.__timelines['ather-gemini-reel'] = gsap.timeline({ paused: true });
+</script>
+<script src="timeline.js"></script>
+</body>
+</html>
