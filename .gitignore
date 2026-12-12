@@ -1,0 +1,6 @@
+frames/
+.snap/
+logs/
+*.log
+node_modules/
+*.tmp

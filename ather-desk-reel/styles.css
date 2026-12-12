@@ -1,0 +1,104 @@
+:root{
+  --cobalt:#2B4EFF;
+  --neon:#2B4EFF;
+  --white:#ffffff;
+  --muted:#b3b3c2;
+  --ink:#0a0a0a;
+  --chip:#23242e;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1280px;height:720px;background:#05060c;overflow:hidden}
+#stage{position:relative;width:1280px;height:720px;overflow:hidden;background:#05060c;
+  font-family:'Satoshi',system-ui,sans-serif;color:var(--white);-webkit-font-smoothing:antialiased}
+
+/* ---------- cobalt bloom ---------- */
+#bg{position:absolute;inset:0;z-index:0;pointer-events:none}
+.blob{position:absolute;border-radius:50%;opacity:.6;mix-blend-mode:screen}
+.b1{width:760px;height:760px;left:-140px;top:-120px;background:radial-gradient(circle at 40% 40%, #6F8BFF, #14205e 55%, transparent 72%)}
+.b2{width:900px;height:900px;right:-260px;top:-40px;background:radial-gradient(circle at 60% 40%, #2B4EFF, #101a4a 55%, transparent 74%);opacity:.42}
+.b3{width:820px;height:820px;left:220px;bottom:-380px;background:radial-gradient(circle at 50% 50%, #6F8BFF, #0e1740 55%, transparent 74%);opacity:.34}
+.grain{position:absolute;inset:0;background:radial-gradient(120% 100% at 50% 50%, transparent 55%, rgba(0,0,0,.6) 100%)}
+
+/* ---------- scene base ---------- */
+.scene{position:absolute;inset:0;z-index:10;opacity:0;visibility:hidden}
+.logo{display:inline-block;line-height:0;filter:drop-shadow(0 0 24px rgba(43,78,255,.55))}
+.amark{width:100%;height:100%;display:grid;place-items:center;background:var(--cobalt);
+  border-radius:26%;color:#fff;font:800 1em/1 'Playfair',serif;letter-spacing:-.04em}
+#pLogo .amark{font-size:52px}
+#endLogo .amark{font-size:58px}
+
+/* ---------- A · brand ---------- */
+.purity-lock{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  display:flex;align-items:center;gap:26px}
+#pLogo{width:88px;height:88px}
+.purity-word{font-size:56px;font-weight:700;letter-spacing:-.02em;white-space:nowrap;display:flex;align-items:center}
+.purity-word .w{color:#fff}
+.purity-word .g{color:var(--neon)}
+.caret{display:inline-block;width:3px;height:.92em;background:var(--neon);margin-left:6px;border-radius:2px;transform-origin:bottom}
+
+/* ---------- B · iris ---------- */
+.iris-wrap{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:26px}
+.iris{width:320px;height:320px;border-radius:50%;border:3px solid var(--neon);
+  box-shadow:0 0 0 6px rgba(43,78,255,.08),0 0 70px rgba(43,78,255,.6),inset 0 0 60px rgba(0,0,0,.7);
+  overflow:hidden;position:relative}
+.iris-img{position:absolute;inset:0;border-radius:50%;
+  background:
+    radial-gradient(circle at 50% 34%, rgba(120,140,220,.55), transparent 42%),
+    radial-gradient(circle at 50% 78%, rgba(43,78,255,.25), transparent 55%),
+    linear-gradient(160deg,#1a2140,#070a14 70%);
+  filter:contrast(1.05)}
+.iris-img:after{content:"";position:absolute;inset:0;border-radius:50%;
+  background:radial-gradient(circle at 50% 62%, rgba(0,0,0,.12), rgba(0,0,0,.66) 80%)}
+.iris-img:before{content:"";position:absolute;left:0;right:0;top:44%;height:3px;background:rgba(111,139,255,.5);
+  box-shadow:0 22px 0 rgba(111,139,255,.35),0 -22px 0 rgba(111,139,255,.35)}
+.iris-name{font-size:24px;color:var(--muted);letter-spacing:.01em}
+
+/* ---------- C · Your workspace ---------- */
+.big-head{position:absolute;left:84px;top:118px;font-size:64px;font-weight:700;letter-spacing:-.02em;display:flex;align-items:center}
+.big-head .w{color:#fff}
+.big-head .gr{color:var(--neon)}
+.artists{position:absolute;left:50%;top:398px;transform:translateX(-50%);display:flex;gap:96px}
+.artist{display:flex;flex-direction:column;align-items:center;gap:16px;width:190px}
+.av{width:172px;height:172px;border-radius:50%;border:2px solid rgba(255,255,255,.26);
+  box-shadow:0 10px 40px rgba(0,0,0,.55)}
+.av1{background:radial-gradient(circle at 50% 40%,#3a4aa0,#101636 70%)}
+.av2{background:radial-gradient(circle at 50% 40%,#2b4eff,#0a1030 72%)}
+.av3{background:radial-gradient(circle at 50% 40%,#5566c8,#0c1130 70%)}
+.an{font-size:22px;color:#e8e8f0;font-weight:600}
+.as{font-size:15px;color:var(--muted);margin-top:-6px;text-align:center}
+
+/* ---------- D · One window ---------- */
+.imm{position:absolute;left:84px;top:120px;width:780px}
+.imm-head{font-size:46px;font-weight:700;letter-spacing:-.02em;color:#fff}
+.imm-body{margin-top:16px;font-size:19px;line-height:1.45;color:#dcdcf0;max-width:720px;font-weight:400}
+.pill{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:12px 22px;border-radius:999px;
+  background:#1c1d28;color:#fff;font-size:18px;font-weight:600;border:1px solid rgba(255,255,255,.08)}
+.pill .spark{color:var(--neon);font-size:18px}
+.cards{position:absolute;left:84px;top:376px;width:730px;display:flex;flex-direction:column;gap:14px}
+.card{display:flex;align-items:center;gap:18px;padding:12px;border-radius:14px;
+  background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.05)}
+.thumb{width:66px;height:66px;border-radius:10px;flex:0 0 auto;display:grid;place-items:center;
+  font:600 20px/1 'GeistMono',monospace;color:#dfe4ff}
+.th1{background:linear-gradient(150deg,#2b4eff,#101a4a)}
+.th2{background:linear-gradient(150deg,#4152c0,#141a40)}
+.th3{background:linear-gradient(150deg,#6f8bff,#1a2460)}
+.cmid{flex:1}
+.ct{font-size:22px;font-weight:700;color:#f4f4ff;letter-spacing:.02em}
+.ca{font-size:15px;color:var(--muted);margin-top:3px}
+.dots{color:#8a8ab0;letter-spacing:2px;font-size:16px}
+
+/* ---------- E · chips + more ---------- */
+.chips{position:absolute;left:50%;top:250px;transform:translateX(-50%);display:flex;gap:14px}
+.chip{padding:11px 26px;border-radius:999px;background:var(--chip);color:#e6e6f0;font-size:20px;font-weight:600}
+.chip.on{background:var(--neon);color:#04102e}
+.more{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  font-size:60px;font-weight:700;letter-spacing:-.02em;color:#fff;white-space:nowrap}
+
+/* ---------- F · experience ---------- */
+.exp{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  font-size:62px;font-weight:700;letter-spacing:-.02em;color:#fff;white-space:nowrap}
+
+/* ---------- G · endcard ---------- */
+.end-lock{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:24px}
+#endLogo{width:96px;height:96px}
+.end-word{font-size:70px;font-weight:700;letter-spacing:-.03em;color:#fff}
