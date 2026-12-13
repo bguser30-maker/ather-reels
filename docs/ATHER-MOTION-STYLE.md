@@ -1,15 +1,13 @@
 # ATHER MOTION STYLE — universal default for every Ather reel
 
-This is the **default motion language** for all Ather edits. Any agent, on any reel
-project, reads this first and builds in this style unless the owner says otherwise.
-It is deliberately project-agnostic: it is NOT tied to Gemini, PaperPit, Spotify or
-any single reference. If a project has no explicit override, **this is the style.**
+The **default motion language** for all Ather edits. Any agent, on any reel project, reads
+this first and builds in this style unless the owner overrides it for a job. It is
+project-agnostic — NOT tied to Gemini, PaperPit, Spotify or any single reference.
 
-Authority: owner (Atharva). Source reference measured 2026-12-13: the “Pintreset”
-kinetic concept loop (Instagram `DgXYGwOtrsn`), because the owner pointed at it and
-said: *“I like this type of edits — transitions, morphs, convert, zooms. Learn this
-style.”* The owner’s rejection of a prior cut was: *“looks like a slideshow — not my
-style.”* This document exists so that never happens again.
+Authority: owner (Atharva). Source reference, re-measured frame-accurately 2026-12-13:
+the **“Pintreset”** Pinterest-concept loop (Instagram `DgXYGwOtrsn`). He pointed at it and
+said: *“I like this type of edits — transitions, morphs, convert, zooms. Learn this style.”*
+His rejection of an earlier cut: *“looks like a slideshow — not my style.”*
 
 ---
 
@@ -17,194 +15,165 @@ style.”* This document exists so that never happens again.
 
 **A reel is one continuous piece of matter changing state — never a sequence of slides.**
 
-If an object, logo, panel or card disappears and a different thing appears in its place,
-that is a slideshow. If the same object **moves, scales, floods with colour, folds, or
-morphs** into the next thing while the camera follows it, that is the style.
-
-Every transition must answer: **what object survives the cut, and how does it change?**
-If nothing survives, redesign the transition.
+Every transition must answer: **what object survives, and how does it change?**
+If nothing survives, redesign it. The reference does this relentlessly: a phrase becomes a
+search field, the search field becomes a pill, the pill’s logo becomes a text caret, cards
+spiral into a logo, a logo constellation collapses into a wordmark. Nothing “appears”.
 
 ---
 
-## 1. THE NON-NEGOTIABLES
+## 1. NON-NEGOTIABLES
 
-1. **No dissolves.** No cross-fades of whole scenes or of elements to black/white and back.
-   Opacity may snap in ≤ 2 frames only when unavoidable; it is not a transition.
-2. **No bare fades.** A fade-in from black/white is a defect unless it is an
-   overexposed bloom *impact* (≤ 3 frames) or a deliberate dip with the subject carried.
-3. **Continuous micro-motion.** Nothing sits frozen. Every element drifts, breathes,
-   floats, orbits or parallaxes. A still frame reads as dead.
-4. **One object persists through each transition** (the “anchor”): logo, pill, card,
-   wordmark, document. The anchor is continuous; the world changes around it.
-5. **Accelerate into cuts, arrive fast.** Motion speed peaks *through* the edit; the next
-   state arrives slightly scaled/offset and resolves. Never ease slowly into a landing.
-6. **Camera is real.** Push-in, punch-zoom, orbit, shake on impact. The frame is a camera,
-   not a canvas.
-7. **60 fps for square/loop social; 30 fps only when the platform forces it.** Motion at
-   60 fps is what makes “jiggly fast” read as premium instead of choppy.
-8. **Colour is a transition tool.** Red/blue/brand floods, background dips to black,
-   radial blooms — the palette changes *carry* the cut. Use them instead of fades.
-9. **Loop-friendly.** The last frame should be able to cut back to the first.
-10. **Legibility is sacred.** Captions, wordmarks, numbers: correct, centered, never clipped.
-    Motion never obscures meaning.
+1. **No dissolves, no bare fades.** Opacity snaps ≤ 2 frames only when unavoidable; never
+   as the transition. The only hard cut in the reference happens once (through black).
+2. **Element continuity.** One anchor object persists through every change (logo, pill,
+   caret, card, wordmark, chart). The world changes around the anchor.
+3. **Continuous micro-motion.** Cards glow/orbit, logos breathe, carets blink, backgrounds
+   drift. No frozen frame outside a deliberate breathing hold.
+4. **Accelerate through, land fast.** Speed peaks *through* the edit; the next state arrives
+   slightly scaled and resolves. Never ease slowly into a landing.
+5. **Camera is real** — push-in, punch, orbit, shake on impact.
+6. **Colour is a transition tool** — brand floods, background dims to black, radial blooms.
+   Use them instead of fades.
+7. **60 fps** for square/loop social. 30 fps only when the platform forces it.
+8. **Real UI micro-detail** — live typing with a blinking caret, placeholder graying,
+   hover states, cursor. It sells “software”, not “motion graphic”.
+9. **Loop-friendly** — the last frame can cut back to the first.
+10. **Legibility is sacred** — wordmarks/captions correct, centered, never clipped.
 
 ---
 
-## 2. THE TRANSITION GRAMMAR (copy these mechanics)
+## 2. SIGNATURE MECHANICS (the actual reference — copy these)
 
-These are the measured mechanics of the accepted reference. Build every Ather reel from
-this vocabulary. Each has a signature, a duration, and an easing.
+Measured from `DgXYGwOtrsn` (1080×1080, 60 fps, 14.77 s loop). These seven are the style.
 
-### T1 — Zoom-through (the workhorse)
-Camera **accelerates** into a target element until it fills the frame; the element then
-becomes the next state.
-- Speed: accelerate into the cut (ease-in / expo.in), peak on the cut, land resolving.
-- Duration: 0.35–0.55 s.
-- Anchor: the element you zoom into.
-- Example (&lt;3.35 s): scattered idea-cards are orbited, camera dives into the cluster,
-  the cards **implode into the logo** on a pink bloom.
+### M1 — Orbit-implode
+Glowing thumbnail cards travel on an **arc orbit** around the centre, each with a soft
+pink glow, plus floating diamonds; then **spiral inward** and merge into the brand mark.
+- Cards keep their glow; the glow field intensifies as they converge.
+- Duration ~0.5–0.7 s; ease-in (accelerating) into the merge.
+- The merge resolves to a small brand squircle, **not** a white flash.
 
-### T2 — Element morph / convert
-The anchor keeps its position and changes **shape/identity** (text→logo, pill→dot,
-doc→page, button→pill).
-- Same centre. Overlap the two states so nothing “appears”.
-- Duration: 0.18–0.32 s.
-- Never cut between the two states; interpolate the shape.
-- Example: search pill → overexposed white pill → red pill (one object, three states).
+### M2 — Mark → caret → field (convert)  ← the money transition
+The brand mark (red squircle with white diamond) shrinks to a tiny square → becomes a
+**red text caret** → a **search pill grows around the caret** and the placeholder fades in.
+- Same centre, continuous scale; the square/caret/pill are one object changing state.
+- Duration ~0.25–0.4 s. This is what “convert, not cut” means.
 
-### T3 — Colour flood / dip-to-black
-A brand colour **wipes or floods** across the frame (or the object), and the background
-**dips to the next colour** (e.g. white → black) while the anchor persists.
-- Flood: 0.10–0.20 s; dip: 0.10–0.18 s; hold carries the subject.
-- This is the correct alternative to a fade.
-- Example (&lt;7.45 s): red floods the pill, background dips to black, red pill survives on black.
+### M3 — Live typing
+The caret types a real query (here “How to get inspiration?”); placeholder grays out; the
+caret blinks; the field submits. Text pops per-character (30–60 ms), never a block swap.
 
-### T4 — Radial bloom / burst
-A soft brand-coloured **radial gradient blooms** from a point; cards/elements **burst
-outward** from the logo to fill the frame, or collapse inward into it.
-- Bloom rise: 0.08–0.15 s to full; settle slower.
-- Cards fly on arcs with slight overshoot, never linear.
-- Example (&lt;9.73 s black→pink; &lt;3.35 s cards→logo; &lt;14.7 s logo→cards→wordmark).
+### M4 — Dim + colour flood
+Background **dims white → grey → black** while the anchor pill holds position; then the
+pill **floods brand red** from one edge. Anchor survives; nothing fades.
+- Dim ~0.25–0.45 s; flood ~0.15–0.25 s. This replaces a scene change.
 
-### T5 — Typography morph
-A wordmark **reflows into new words** by letters dropping/adding/rearranging, not a fade.
-- Persist one or two letterforms across the change to sell continuity.
-- Per-letter stagger 30–70 ms; never a uniform block swap.
-- Example: “Pintreset” → “Out of ideas?” (the P/t persist; the rest composes in).
+### M5 — The single hard cut (through black)
+Once per piece, at maximum black, a hard cut to the bloom (diff spike ~220). Deliberate,
+earned, and only after a dark hold. Never use black cuts as a routine transition.
 
-### T6 — Impact hold with breathing
-After a big transition the subject **bobs / breathes** on a flooded background (e.g. logo
-on black) — the only near-static beat, and it still moves (scale 1.0↔1.02, 2–4 px drift).
-- Duration: 1.5–2.5 s max; never longer without a new beat.
+### M6 — Radial constellation
+Cards explode outward from the logo onto **spokes with thin connector lines** (a network/
+mind-map of ideas), rotate/drift, and later **collapse back in**. Diamonds ride the spokes.
+- Burst ~0.3–0.5 s (expo.out with overshoot); collapse ~0.4 s (expo.in).
 
-### T7 — Punch-in landing
-Every landing gets a tiny camera impact: 3–6 px shake over ~0.3 s + scale settle
-(1.04→1.0, expo.out). Sells weight.
+### M7 — Letter morph → wordmark
+A dot becomes the **“i”**, the stem grows, and the wordmark **“Pintreset”** composes letter
+by letter, colour-shifting black→brand-red. Per-letter stagger 40–70 ms; no fade.
 
 ---
 
-## 3. EASING & DURATION BUDGET (exact)
+## 3. MEASURED TIMELINE (one 14.77 s loop; proof, not vibes)
 
-Use custom curves, never bare `ease`/`linear` on entrances.
+Per-frame mean-diff (0–255): cuts/dips spike 20–220; morphs 10–20; intended dark hold still
+breathes (~0.3–0.8). Extract frames + numpy to reproduce.
+
+| Time (s) | Beat | Mechanics |
+|---|---|---|
+| 0.00–0.30 | open | large “Out of ideas?” phrase on light, composing/scaling |
+| 0.30–2.10 | build | phrase settles; glowing thumbnail cards + diamonds fly onto an arc orbit |
+| 2.97–3.60 | **M1** | cards **spiral-implode** into the centre → red squircle w/ white diamond → tiny square |
+| 3.40–4.30 | **M2** | square → **red caret** → search pill grows (“Search or …”) on pink grid |
+| 4.30–7.20 | **M3** | caret types **“How to get inspiration?”**; placeholder grays; submits |
+| 7.20–7.95 | **M4** | bg dims white→grey→black; pill **floods red** → red pill on black |
+| 7.95–9.65 | hold | black background, red “Search” pill + cursor; breathing (~2 s) |
+| 9.73 | **M5** | one **hard cut** black → pink bloom (diff 220) |
+| 9.73–13.30 | **M6** | cards **burst out** onto spokes around the P logo, rotate/drift, collapse |
+| 13.30–14.77 | **M7** | constellation → logo → dot → “i” → **“Pintreset”** wordmark (black→red) |
+| 14.77 | loop | cuts back to “Out of ideas?” |
+
+**Common misreadings to avoid:** it is not “Pintreset” at the open (it opens on
+“Out of ideas?”); the 3.35 s moment is **not a white flash** (it is the card implosion);
+the middle is **not** a card grid (it is a typing search field). Copy the real thing.
+
+---
+
+## 4. EASING & DURATION
 
 ```
---ease-out:    cubic-bezier(0.23, 1, 0.32, 1)      /* enters / resolves / reveals */
---ease-in-out: cubic-bezier(0.77, 0, 0.175, 1)     /* on-screen moves, morphs */
---ease-in:     cubic-bezier(0.64, 0, 0.78, 0)      /* accelerate into a cut only */
---expo-out:    cubic-bezier(0.16, 1, 0.3, 1)       /* punch-in landings, blooms */
---expo-in:     cubic-bezier(0.7, 0, 0.84, 0)       /* exits toward camera */
+--ease-out:    cubic-bezier(0.23, 1, 0.32, 1)   /* enters / resolves / reveals */
+--ease-in-out: cubic-bezier(0.77, 0, 0.175, 1)  /* on-screen moves, morphs */
+--ease-in:     cubic-bezier(0.64, 0, 0.78, 0)   /* accelerate into a merge/cut */
+--expo-out:    cubic-bezier(0.16, 1, 0.3, 1)    /* bursts, punch-in landings */
+--expo-in:     cubic-bezier(0.7, 0, 0.84, 0)    /* exits toward camera, collapses */
 ```
 
 | Beat | Duration |
 |---|---|
-| Zoom-through | 350–550 ms |
-| Morph / convert | 180–320 ms |
-| Colour flood / dip | 100–200 ms |
-| Bloom impact | 80–150 ms |
-| Punch-in shake | 250–350 ms |
-| Per-letter stagger | 30–70 ms |
+| Orbit-implode / merge | 500–700 ms |
+| Mark → caret → field | 250–400 ms |
+| Type per char | 30–60 ms |
+| Dim + colour flood | dim 250–450 ms, flood 150–250 ms |
+| Hard cut (through black) | 1–2 frames, once |
+| Constellation burst / collapse | 300–500 ms / ~400 ms |
+| Letter morph | 40–70 ms per letter |
 | Breathing hold | 1.5–2.5 s |
 
-Rule of thumb: **if a tween can be 0.3 s instead of 0.5 s, it should be.**
+Rule: **if a tween can be 0.3 s instead of 0.5 s, do it.**
 
 ---
 
-## 4. THE REFERENCE, MEASURED (proof, not vibes)
+## 5. AGENT BUILD CHECKLIST
 
-Source `DgXYGwOtrsn`: 1080×1080, **60 fps**, 1772 frames, 29.55 s = a **14.77 s loop ×2**.
-Per-frame mean-diff analysis (0–255): cuts/dips spike 20–220; morphs sit 10–20; a true
-static would be &lt; 2 (never occurs except the intended black hold, which still breathes).
-
-| Time (s) | Beat | Mechanic |
-|---|---|---|
-| 0.00–0.13 | open | bright light; wordmark on light |
-| 0.58–2.10 | A | wordmark morph + idea-cards fly in / orbit; continuous |
-| 2.97–3.35 | A→B | **accelerating zoom** into the card cluster (diff climbs 8→21) |
-| 3.35–3.55 | zoom-through | cards **implode into the logo** on a pink bloom; overexposed |
-| 3.55–7.35 | hold | logo / search scene on light; cards constellation; gentle drift |
-| 7.35–7.52 | B→C | **red flood + dip to BLACK**; pill survives |
-| 7.52–9.70 | hold | logo bobbing on black (the only near-static beat; still breathing) |
-| 9.73 | C→D | **hard cut black → pink radial bloom** (diff 220) |
-| 9.73–14.70 | D | bloom + cards burst outward + wordmark reveal |
-| 14.77 | loop | cuts back to open |
-
-**Key insight:** almost no bare fades. Transitions are zoom-throughs, card-implosions,
-colour floods, dips-to-black, bloom bursts and wordmark morphs. The “cut” is hidden inside
-motion or a colour flood.
-
-Reproduce this measurement yourself:
-
-```bash
-ffmpeg -i ref.mp4 -vf "tblend=all_mode=difference,signalstats,metadata=print:key=lavfi.signalstats.YAVG" -f null -
-# or, exact: extract frames then per-frame |Δ| in Python (numpy/PIL), flag >22 cut, >11 move
-```
-
----
-
-## 5. HOW TO BUILD IT (agent checklist)
-
-Before any render:
-
-1. **Storyboard in transitions, not scenes.** For each beat write: anchor object → next
-   state → mechanic (T1–T7) → duration. If a beat has no anchor, redesign it.
+1. **Storyboard in transitions.** For each beat: anchor → next state → mechanic (M1–M7)
+   → duration. No anchor = redesign.
 2. **One paused deterministic timeline** (GSAP `window.__timelines[...]`, seek per frame).
-   No wall-clock animation. `fromTo` needs `immediateRender:false` when scheduled after 0.
-3. **Zoom lives on an inner wrapper** with a fixed `transform-origin` chosen at build time.
-4. **Motion blur in post** (`scripts/mblur.py`, blend 0.15/0.30/0.55) inside transition
-   windows only (~10–20 frames each), never CSS blur on big elements.
-5. **Probe every transition**: render t−1 frame, the cut, t+2–6 frames; inspect at 4× crop.
-   No full render until the strip is clean.
-6. **Render**, mux audio, verify md5 + ffprobe + a 4-up QC tile.
-7. **Deliver** mp4 + poster + preview grid; md5 both ends.
+   `fromTo` needs `immediateRender:false` when scheduled after 0.
+3. **Morphs share a centre**; interpolate shape, never swap.
+4. **Zoom on an inner wrapper** with a fixed `transform-origin` set at build time.
+5. **Motion blur in post** (`scripts/mblur.py`, 0.15/0.30/0.55) inside transition windows
+   only (~10–20 frames); never CSS blur on large elements.
+6. **Probe** t−1, the cut, t+2–6 at 4× crop before any full render.
+7. **Render → mux → verify** (ffprobe, md5, 4-up QC tile) → **deliver** (mp4 + poster + preview
+   grid, md5 both ends).
 
-### Build-time self-check (reject your own cut if any is true)
-- Any scene fades in/out from black/white as the transition → **fail**.
-- Any element appears from nowhere instead of morphing from the anchor → **fail**.
-- Two consecutive frames with near-zero change outside a breathing hold → **fail**.
-- Easing is `ease`/`linear` on an entrance or a landing → **fail**.
-- A transition is a scene swap rather than an object changing state → **fail**.
+### Self-reject if any is true
+- A scene fades in/out as the transition → fail.
+- An element appears from nowhere instead of morphing from the anchor → fail.
+- Two consecutive near-identical frames outside a breathing hold → fail.
+- `ease`/`linear` on an entrance or landing → fail.
+- A transition is a scene swap, not an object changing state → fail.
+- It reads as separate slides at 0.5× speed → fail.
 
 ---
 
 ## 6. APPLYING TO EXISTING PROJECTS
-
-- **PaperPit commercial** (v3 was rejected as “slideshow”): rebuild the transitions as
-  T1/T2/T3/T4 — the chart, order ticket, journal sheet and logo must be **anchors** that
-  persist and morph; the background dips/floods with brand colour; the chart draw is a
-  camera move, not a panel that fades in. See `paperpit-commercial/LEDGER.md`.
-- **Any new reel**: start here. Only the brand palette and content change; the grammar
-  above is fixed.
+- **PaperPit commercial** (v3 rejected as “slideshow”): rebuild as M1–M7. The chart, order
+  ticket, journal and logo are **anchors** that persist and convert; the chart is a camera
+  move, not a panel fading in; the brand colour floods/dims carry transitions. See
+  `paperpit-commercial/LEDGER.md`.
+- **Any new reel**: start here. Only palette + content change; the grammar is fixed.
 
 ---
 
 ## 7. WHEN THE OWNER SAYS…
-
-- *“looks like a slideshow”* → a transition lost its anchor; rebuild as a morph/zoom/flood.
-- *“same transitions”* → copy the mechanics (T1–T7), not just the layout.
-- *“frame by frame”* → produce contact sheets + transition strips at 1× time and read them.
-- *“faster”* → shorten toward the low end of the duration budget on every beat.
+- *“looks like a slideshow”* → a transition lost its anchor; rebuild as morph/convert/flood.
+- *“same transitions”* → copy M1–M7 mechanics, not the layout.
+- *“watch it more carefully”* → re-extract frames, rebuild transition strips at 1×, re-measure.
+- *“faster”* → move to the low end of every duration.
 
 ---
 
-*Living document. When a new reference is judged “my style”, append its measured
-mechanics here. Never rewrite the laws above without the owner.*
+*Living document. When a new reference is judged “my style”, append its measured mechanics.
+Never rewrite the laws without the owner.*

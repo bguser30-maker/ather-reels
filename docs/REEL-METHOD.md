@@ -187,10 +187,11 @@ The default motion language for ALL Ather reels now lives in
 
 Reference `DgXYGwOtrsn` ("Pintreset" kinetic loop): 1080×1080, 60fps, 1772 frames,
 29.55s = 14.77s loop ×2. Measured mechanics:
-- &lt;3.35s accelerating **zoom-through** into orbiting idea-cards that **implode into the logo** on a pink bloom.
-- &lt;7.45s **red flood + dip to black**, pill survives (−> black hold with logo bobbing).
-- 9.73s hard cut black → **pink radial bloom**, cards burst outward, wordmark reveal.
-- Wordmark **morphs** "Pintreset" → "Out of ideas?" (letters persist, no fade).
+- &lt;3.35s glowing cards spiral-**implode** into the brand mark on a pink field (not a white flash).
+- &lt;7.45s background dims white→grey→black while the pill holds; pill **floods red** (−> red “Search” pill on black).
+- 9.73s one earned **hard cut** black → pink radial bloom (diff 220).
+- &lt;4.3s the logo squircle **converts** to a red text caret, then a search field grows around it; live typing “How to get inspiration?”.
+- 9.7–14.7s **radial constellation** of cards on spokes bursts out and collapses; end **letter morph** dot → “i” → wordmark “Pintreset” (black→red). Opening line is “Out of ideas?”.
 - 60fps; almost no bare fades; every transition carries an anchor object.
 
 Doctrine summary (full detail in the style doc): one law — a reel is one continuous
