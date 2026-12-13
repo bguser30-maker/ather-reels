@@ -177,3 +177,26 @@ setsid nohup bash render-gemini.sh >/dev/null 2>&1 < /dev/null &   # render → 
 # poll logs/render.log; deliver: cp to phone, chmod 666, sync, md5 both ends
 ```
 413 frames ≈ 4–5 min on this phone (one chromium worker, no blur, snapshots first).
+
+## v5 — UNIVERSAL STYLE DOCTRINE (2026-12-13, owner-directed)
+
+The default motion language for ALL Ather reels now lives in
+**`docs/ATHER-MOTION-STYLE.md`**. Read it before any edit. It is project-agnostic
+(not Gemini-specific). It was written because the PaperPit v3 cut was rejected as
+"slideshow — not my style", and the owner pointed at a new reference to learn:
+
+Reference `DgXYGwOtrsn` ("Pintreset" kinetic loop): 1080×1080, 60fps, 1772 frames,
+29.55s = 14.77s loop ×2. Measured mechanics:
+- &lt;3.35s accelerating **zoom-through** into orbiting idea-cards that **implode into the logo** on a pink bloom.
+- &lt;7.45s **red flood + dip to black**, pill survives (−> black hold with logo bobbing).
+- 9.73s hard cut black → **pink radial bloom**, cards burst outward, wordmark reveal.
+- Wordmark **morphs** "Pintreset" → "Out of ideas?" (letters persist, no fade).
+- 60fps; almost no bare fades; every transition carries an anchor object.
+
+Doctrine summary (full detail in the style doc): one law — a reel is one continuous
+piece of matter changing state, never a sequence of slides; no dissolves/bare fades;
+continuous micro-motion; element-continuity morphs (T1–T7); accelerate into cuts;
+colour floods and dips carry transitions; 60fps for square/loop.
+
+PaperPit: v3 rejected as slideshow → rebuild transitions as anchors (see
+`paperpit-commercial/LEDGER.md`).
