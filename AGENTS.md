@@ -24,3 +24,10 @@ Then read the project’s own `LEDGER.md` (e.g. `paperpit-commercial/LEDGER.md`,
 - 2026-12-13 — v1 doctrine written from the owner-approved “Pintreset” reference
   (`DgXYGwOtrsn`): 1080×1080, 60fps, 14.77s loop, zoom-throughs, card-implosion, colour
   floods, dip-to-black, radial blooms, typography morphs. See the doc for exact timings.
+
+## Docs location (owner rule, 2026-12-13)
+- **All shared/reel docs live in the universal folder `docs/`** (e.g.
+  `docs/ATHER-MOTION-STYLE.md`, `docs/REEL-METHOD.md`). Do not scatter doctrine into
+  per-project folders (not `ather-gemini-reel/`, not `paperpit-commercial/docs/`).
+- A project’s `LEDGER.md` may stay with the project for cold-start state, but it points
+  to the universal docs for style/method. New doctrine → append to `docs/`.
