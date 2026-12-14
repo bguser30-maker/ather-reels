@@ -75,3 +75,17 @@ exactly and only swaps the Pinterest ad content for Ather Desk.
 - Fixes: 1-arg `clamp` clamped typed length to 1 (typing now correct); `#dmark` centred with
   inset/margin/rotate/scale; node titles no longer `undefined`; badge opacity retimed so the
   collapse dot does not show through (badge out 13.22-13.42, dot in 13.30-13.58).
+
+## v4 — white / obsidian / Poppins (owner override, 2026-12-14)
+
+Owner: "USE BLACK TEXT AND OBSIDIAN BLACK FOR OTHER GRAPHICS BG WHITE FONT POPPINS".
+
+- Colour: page `#FFFFFF`; ink and every graphic `#0A0A0F`; washes `#F2F2F4`; bloom
+  `#FFFFFF -> #E6E6EA`; hairlines `#E8E8EC`. No red anywhere.
+- Type: Poppins (vendored TTFs 300-600) for marquee, caption, wordmark and the search line;
+  Geist Mono for the micro labels inside cards.
+- Motion unchanged in grammar (one continuous object, anchors, no dissolves): marquee shrinks
+  into the caption, cards orbit/implode into the caret, capsule slides from the right, liquid
+  pill becomes a circle, arrow becomes the diamond, constellation collapses into the dot,
+  wordmark zoom-reveals and slides out.
+- Wordmark: Poppins 198 px with scaleX .82, letter-spacing -.03em, solid ink.

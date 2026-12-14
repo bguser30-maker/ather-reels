@@ -100,3 +100,46 @@ measured reference (DgXYGwOtrsn): same palette, same layout, same motion, same b
 - Never resolve a transition as a fade or scene swap. Every beat keeps an anchor and morphs.
 - Truth only: “plans, hires and executes”, streams thoughts / tool calls / answers, operates
   Windows apps, 360M tokens free, Unlimited Agents / Full Autonomy (Pro), six themes.
+
+## v4 — owner override: white bg, obsidian text/graphics, Poppins, measured frame-by-frame (2026-12-14)
+
+Owner: "USE BLACK TEXT AND OBSIDIAN BLACK FOR OTHER GRAPHICS BG WHITE FONT POPPINS" after
+"STILL REJECTED ... WATCH THE REFERENCE FRAME BY FRAME BY CONTACT SHEET".
+
+- Palette (final, per owner over measurement): page `#FFFFFF`, ink `#0A0A0F`, all graphics
+  obsidian `#0A0A0F`, washes `#F2F2F4`, bloom `#FFFFFF -> #E6E6EA`, hairline `#E8E8EC`.
+  The reference's red is gone everywhere; monochrome is the brand direction.
+- Type: Poppins (300/400/500/600 TTFs vendored in `assets/`), display + UI headings; Geist Mono
+  for micro labels. Marquee 352 px, caption 74 px, search line 64 px, wordmark 198 px @ 0.82
+  scaleX (measured 829x202 px on the frame, reference wordmark 757x150).
+- Reference measured by contact sheet (`qc4/ref_word_strip.png`, `qc4/sidebyside.png`):
+  marquee glyph cap ~0.247 of frame; search line starts x 212; chip grey starts ~x 940 and is
+  clipped by the frame edge; wordmark settles by ~13.8 s.
+- Beats (14.7667 s, 886 frames @60fps): marquee "Out of ideas?" -> marquee physically shrinks
+  into the caption (top-center -> centre, scale 1 -> 0.4 during 1.30-1.66) while 8 Ather Desk
+  cards spring onto a ring + grey halo -> implode to a black rounded square -> morphs to the
+  search caret -> light tile wash + white search capsule sliding in from the right (left edge
+  lands at x 150) with ghost "Search or Ask anything" -> typing "How to hire an AI agent?"
+  from x 212, grey "Search" chip clipped at the right edge, cursor click -> light dip +
+  white capsule whose black liquid rises -> black circle + white arrow (rotate up->right) ->
+  black circle + white diamond + orbiting radius arcs -> light bloom -> 8-node constellation
+  (thin ink spokes, ink badge, white diamond) -> badge shrinks into a 54 px ink dot ->
+  "Ather Desk" wordmark zoom-reveal -> slide out left, loop.
+- Fixes this pass: marquee now scales down into the caption (was an empty crossfade); caption
+  pop retimed 1.40-1.72; cards pop 1.55+; cluster ring widened (max offset 398) so cards stay
+  mostly in frame; implode fades cards with scale (no text collision); bar set left:150 with
+  barline 62 so the capsule edge + text land at the measured x 212; chip moved to 760 (clips at
+  the right like the reference); wave uses a 100% fill with a 36 px ellipse crest; pill turns
+  its label white as the liquid passes; logo shadow softened (.18); trail rebuilt as two
+  orbiting radius arcs; constellation collapse fades cards by 2.0x and shrinks them 0.95x so
+  the beat reads as a shrink, not a grey smear; badge shrinks 0.62x into the dot; wordmark is
+  solid ink (owner: black text), no colour sweep.
+
+## Verified (v4)
+- `ffprobe`: h264 1080x1080, 60/1, **886 frames**, yuv420p, 14.766667 s, **2,327,754 B**;
+  audio AAC 48 kHz stereo, `volumedetect` mean -17.2 dB, peak 0.0 dB.
+- MD5 `EA292A18BEFC87E2ACFA17612E6B243A` (delivery copy verified identical).
+- Delivered: `deliveries/ather_desk_commercial_v4.mp4`, `poster_v4.png` (constellation),
+  `cover_v4.png` (wordmark), `preview_grid_v4.png` (28-beat contact sheet).
+- Render: `python fastrender.py --frames 886 --workers 6 --no-blur` (226 s), auto-muxed with
+  `assets/ref.wav`.

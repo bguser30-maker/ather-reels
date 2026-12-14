@@ -9,3 +9,5 @@ __pycache__/
 assets/ref.wav
 _oldseek.txt
 *.log
+probe2/
+qc4/
