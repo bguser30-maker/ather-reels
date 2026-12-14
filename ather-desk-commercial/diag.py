@@ -31,7 +31,7 @@ JS="""(()=>{
  const inner=p.querySelector('.inner');
  const cs=getComputedStyle(inner);
  const r=inner.getBoundingClientRect();
- const top=document.elementFromPoint(540,540);
+ const top=document.getElementById('typed').textContent+'|'+document.getElementById('word').style.display;
  return JSON.stringify({
   color:cs.color,font:cs.fontFamily,size:cs.fontSize,
   rect:[r.x,r.y,r.width,r.height],
@@ -56,7 +56,7 @@ async def main():
                 r=await c.ev("window.__ready === true")
                 if r.get("result",{}).get("value"):break
                 await asyncio.sleep(.1)
-            for T in [0.5]:
+            for T in [5.6,6.4]:
                 await c.ev(f"window.__seek({T});void document.body.offsetHeight;")
                 await asyncio.sleep(.35)
                 r=await c.ev(JS)
@@ -69,4 +69,5 @@ async def main():
         except:proc.kill()
         log.close();shutil.rmtree(prof,ignore_errors=True)
 asyncio.run(main())
+
 

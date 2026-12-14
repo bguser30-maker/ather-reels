@@ -1,7 +1,9 @@
 frames/
 probe/
 qc/
+qc3/
 out/
+deliveries/
 .taste-skill/
 __pycache__/
 assets/ref.wav

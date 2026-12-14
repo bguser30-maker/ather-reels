@@ -53,3 +53,25 @@ shit rrejected watch reference copy it exactly." Changes:
   pill text fades by 7.42; the pump drops to z12 so the cream panel (8.30-9.72) lands on cobalt.
 - Audio: the reference one-loop bed (assets/ref.wav, 14.7667 s) muxed AAC 48k stereo.
 - Fix: resize listener now re-seeks the last T (was resetting to 0 and blanking probes/opener).
+
+## v3 reference copy (2026-12-14, after second rejection)
+Owner: "still rejected copy the reference completely colors etc just change the pinterest ad
+to Ather desk." v2's dark palette is gone; v3 copies the reference palette, layout and motion
+exactly and only swaps the Pinterest ad content for Ather Desk.
+
+- Colours (measured from reference, locked): paper `#EFEFEF`, red `#DF0014`, black `#000000`,
+  rose glow `#F3D4D9`/`#F2E2E6`, white pill `#FFFFFF`. Type: Instrument Sans (aliased
+  `Satoshi`) + Geist Mono, both vendored in `assets/`.
+- Beats (14.7667 s, 886 frames @60fps): big "Out of ideas?" marquee -> orbiting pins + white
+  caption card -> implode to red bloom -> pale pink tile grid -> white search pill ->
+  type "How to get inspiration?" -> dip to black, red pill + white text + cursor -> red circle
+  + white arrow -> red squircle + white diamond -> paper constellation (8 nodes on spokes, red
+  badge centre) -> collapse to black dot -> "Ather Desk" wordmark letters scroll black->red ->
+  loop to opener.
+- Camera: slow push 1.0->1.03 plus a short implode shake; the whole reel is one continuous
+  object changing state (no slides, no bare dissolves).
+- Ather Desk specifics: pins = Ather Desk mini product cards (dark agent/chart cards + white
+  diamond cards); logo = white diamond on red; wordmark = "Ather Desk".
+- Fixes: 1-arg `clamp` clamped typed length to 1 (typing now correct); `#dmark` centred with
+  inset/margin/rotate/scale; node titles no longer `undefined`; badge opacity retimed so the
+  collapse dot does not show through (badge out 13.22-13.42, dot in 13.30-13.58).

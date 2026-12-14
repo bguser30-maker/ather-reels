@@ -67,6 +67,35 @@ moments `line-carries-colour` + `counter-rolls`.
 - Optional: 16:9 and 9:16 cuts, and a phone delivery copy (mp4 + poster + md5).
 - PaperPit commercial remains rejected (v3) — not part of this deliverable.
 
+## v3 - full reference copy (2026-12-14, after second owner rejection)
+Owner: "still rejected copy the reference completely colors etc just change the pinterest ad
+to Ather desk." v2 (dark Ather palette) thrown away. v3 is a from-scratch rebuild against the
+measured reference (DgXYGwOtrsn): same palette, same layout, same motion, same beats.
+
+- Palette measured from the reference and locked: paper `#EFEFEF` (neutral grey, not warm),
+  red `#DF0014`, black `#000000`, rose glow `#F3D4D9`/`#F2E2E6`, white pill `#FFFFFF`.
+- Structure copied exactly: 0-1.5 giant "Out of ideas?" marquee (red/black) -> 1.5 white
+  caption card + 8 pins fly in/orbit with rose glow -> 3.5 implode into red bloom -> 4.0 pale
+  pink tile grid + white search pill -> 5-7 typing "How to get inspiration?" -> 7.1 dip to
+  black, pill turns red with white text -> 8.5 red circle + white arrow -> 9.0 red squircle +
+  white diamond -> 9.9 paper constellation of 8 nodes on spokes with red badge centre ->
+  12.9 collapse to a black dot -> 13.4-14.77 "Ather Desk" wordmark letters scroll black->red.
+- Pinterest content swapped only: pins are Ather Desk mini cards (dark agent/chart cards +
+  white diamond cards), logo is the white diamond on red squircle/circle, wordmark Ather Desk.
+- Bugs fixed this pass: `clamp` was 1-arg and clamped the typed length to 1 (typing now
+  works); `#dmark` centring via inset+margin auto+rotate+scale; node title `undefined` ->
+  filtered defs; red bars pushed to constellated cards; badge opacity retimed so the collapse
+  dot no longer shows through a translucent badge (badge out 13.22-13.42, dot in 13.30-13.58).
+
+## Verified (v3)
+- `ffprobe`: h264 1080x1080, 60/1, **886 frames**, yuv420p, 14.766667 s, 3,629,835 B; audio
+  AAC 48 kHz stereo.
+- `volumedetect`: mean -17.2 dB, peak 0.0 dB (reference bed audible).
+- MD5 `A907E1776E81FEC4FA1539FB4A88A1AF`.
+- QC contact sheet `qc3/contact_sheet.png` (21 beats) reads continuous and on-style:
+  marquee -> cluster -> implode/bloom -> pink grid -> search -> typing -> black/red pill ->
+  red circle -> red squircle -> constellation -> collapse -> Ather Desk wordmark -> scroll out.
+
 ## Rules
 - Never resolve a transition as a fade or scene swap. Every beat keeps an anchor and morphs.
 - Truth only: “plans, hires and executes”, streams thoughts / tool calls / answers, operates

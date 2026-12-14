@@ -33,7 +33,7 @@ class CDP:
     async def ev(s,e): return await s.send("Runtime.evaluate",{"expression":e,"returnByValue":True})
 
 async def main():
-    times=[0.3,1.2,2.4,3.2,3.7,5.0,6.7,7.5,8.8,9.75,10.2,11.5,12.9,13.6,14.3]
+    times=[0.4,1.1,1.8,2.4,3.1,3.7,4.2,4.8,5.6,6.4,7.6,8.2,8.5,9.1,9.6,10.5,11.6,12.4,13.2,13.9,14.6]
     fps=60
     chrome=find_chrome(); port=free_port(); prof=Path(tempfile.mkdtemp(prefix="probe_"))
     url=Path(ROOT,"index.html").as_uri()
@@ -66,4 +66,5 @@ async def main():
         log.close(); shutil.rmtree(prof,ignore_errors=True)
 
 asyncio.run(main())
+
 
