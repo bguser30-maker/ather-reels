@@ -41,3 +41,15 @@ changing state — never slides.
 
 Self-reject if any beat is a scene swap instead of an object changing state, or a fade used as a
 transition, or it reads as slides at 0.5×.
+
+## v2 motion upgrade (2026-12-14, after owner rejection)
+Owner: "not having those sfx sound and bg music bro and transitons zooms etc bro this looks
+shit rrejected watch reference copy it exactly." Changes:
+- Retimed to the reference beat grid: 14.7667 s, 886 frames @60fps (was 16.5 s / 990).
+- Camera layer on #stage: slow push 1.0->1.02, punch-in to 1.075 at the implode, 1.12 on the
+  dim, 1.15->1.02 across the cut with 7px impact shake, coast 1.02->1.05, settle 1.05->1.0.
+- Floating diamond chips (.odia) join the orbit so more than cards implodes.
+- Pill floods the WHOLE frame in cobalt (scale x34 across 7.32-7.95) instead of only dimming;
+  pill text fades by 7.42; the pump drops to z12 so the cream panel (8.30-9.72) lands on cobalt.
+- Audio: the reference one-loop bed (assets/ref.wav, 14.7667 s) muxed AAC 48k stereo.
+- Fix: resize listener now re-seeks the last T (was resetting to 0 and blanking probes/opener).

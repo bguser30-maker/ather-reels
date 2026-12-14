@@ -4,3 +4,6 @@ qc/
 out/
 .taste-skill/
 __pycache__/
+assets/ref.wav
+_oldseek.txt
+*.log
