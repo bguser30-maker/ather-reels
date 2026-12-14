@@ -1,0 +1,43 @@
+# Ather Desk — Commercial (design contract)
+
+**Type:** software / AI workforce desktop app. **Main action:** Start free.
+**Source law:** `docs/ATHER-MOTION-STYLE.md` (M1–M7). This is ONE continuous piece of matter
+changing state — never slides.
+
+## Deal (from design-taste CLIs + brand truth)
+- **Palette:** near-black ground `#0a0d14`, surface `#131824`, ink `#e9edf3`, muted `#8891a1`,
+  **Ather cobalt accent `#2B4EFF`** (client brand overrides the dealt `#5ab9fc`), warm highlight
+  sheet **cream `#F3EBDD`** (Ather editorial). Why: the deal's near-black + blue AI ground, branded
+  to Ather cobalt; cream carries the live "mission control" panel for warmth.
+- **Type:** Satoshi (display, 400/500) + Geist Mono (labels/stats) — the product's real bundled
+  faces, truer than the generic deal.
+- **Radius:** soft (16) / pill (999).
+- **Moments (from deal):** `line-carries-colour` (cobalt line climbs through the mission panel,
+  revealing rows below it) + `counter-rolls` (token figure rolls to 360M).
+
+## Format
+1080×1080, 60 fps, 16.5 s (990 frames), loop-friendly.
+
+## Beat map (anchor → next state → mechanic → time)
+| # | Beat | Anchor | Mechanic | Time |
+|---|---|---|---|---|
+| 0 | "Your AI workforce." composes on near-black | phrase | type compose | 0.00–0.40 |
+| 1 | glowing task cards fly onto an arc orbit | phrase→cards | build/orbit | 0.40–2.50 |
+| 2 | cards spiral-implode into cobalt mark | cards→mark | **M1 orbit-implode** | 2.50–3.25 |
+| 3 | mark → square → caret → search pill | mark→caret→pill | **M2 convert** | 3.25–4.00 |
+| 4 | caret types "Hire an agent to audit my repo", submits | pill | **M3 live typing** | 3.95–6.30 |
+| 5 | bg dims to black, pill floods cobalt | pill | **M4 dim + flood** | 6.30–7.00 |
+| 6 | cream Mission Control panel; cobalt line climbs, rows reveal; tokens roll | pill→panel | **moment: line-carries-colour + counter-rolls** | 7.00–8.60 |
+| 7 | panel recedes to black; one hard cut | panel | **M5 hard cut** | 8.70–9.05 |
+| 8 | cards burst onto spokes around mark; rotate/drift; collapse | mark | **M6 constellation** | 9.15–12.15 |
+| 9 | mark → dot → "Ather Desk" letter morph + tagline | mark→wordmark | **M7 letter morph** | 12.15–15.40 |
+| 10 | wordmark breathes, loops to open | wordmark | hold | 15.40–16.50 |
+
+## Truth (real product facts only)
+- "The AI workforce that plans, hires and executes." (package description)
+- Streams thoughts, tool calls and answers into a calm surface; operates Windows apps via UI Automation.
+- Pro: Unlimited Agents, Custom Hiring, Full Autonomy. Free: 1 day full access, 360M tokens.
+- Six themes. Encrypted/secure build.
+
+Self-reject if any beat is a scene swap instead of an object changing state, or a fade used as a
+transition, or it reads as slides at 0.5×.
