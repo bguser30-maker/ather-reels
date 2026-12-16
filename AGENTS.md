@@ -31,3 +31,18 @@ Then read the project’s own `LEDGER.md` (e.g. `paperpit-commercial/LEDGER.md`,
   per-project folders (not `ather-gemini-reel/`, not `paperpit-commercial/docs/`).
 - A project’s `LEDGER.md` may stay with the project for cold-start state, but it points
   to the universal docs for style/method. New doctrine → append to `docs/`.
+
+<!-- id:a3f468ae0b44 --> (2026-12-16)
+DIRECTOR CONSTITUTION (user, 2026-12-15, authoritative): the owner pasted the full
+"Autonomous Cinematic Video Director" constitution and it now governs every video I direct.
+Full verbatim text saved at docs/DIRECTOR-CONSTITUTION.md. Core laws I must follow on every
+reel: (1) ONE persistent visual universe/background, never reset it per scene; (2) ONE locked
+palette, no random rainbow; (3) CONTINUITY over cuts - each visual EVOLVES into the next
+(morph/convert/zoom-through/flood), never a dissolve, never a slideshow, every transition must
+pass the continuity test "how does outgoing become incoming"; (4) speaker is narrator not the
+main visual (max ~4s on screen); (5) camera must actively direct (punch-ins, push, parallax,
+overshoot) with a motivated focal point; (6) typography is kinetic and becomes the composition;
+(7) continuous micro-events every ~0.5-1.5s, no static frames; (8) narration drives the visuals;
+(9) real audio forensics + sound design; (10) I decide the creative, do not ask the user to
+direct individual moves; (11) inspect the real export, never claim success without watching it.
+This overrides my default habits. Applies to the atharva-intro reel and all future reels.
