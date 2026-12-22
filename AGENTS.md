@@ -46,3 +46,15 @@ overshoot) with a motivated focal point; (6) typography is kinetic and becomes t
 (9) real audio forensics + sound design; (10) I decide the creative, do not ask the user to
 direct individual moves; (11) inspect the real export, never claim success without watching it.
 This overrides my default habits. Applies to the atharva-intro reel and all future reels.
+
+<!-- id:9818dd9561cd --> (2026-12-22)
+DIRECTOR CONSTITUTION EXTENSION — SECTIONS 16–39 (user, 2026-12-22, standing order)
+The owner pasted sections 16–39 ("Think like a creative director", visual identity, visual metaphors, graphic choreography, graphs/velocity, typography, UI choreography, camera, compositing, materials, sound identity, rhythm, colour, micro-details, density, accessibility, production pipeline, taste/references, every second earns its place, frame-by-frame critique, taste/self-correction, complete visual sequences, final creative standard, and section 39 "Exact reference replication"). User then said: "i just wrote too long follow it every time u must not forget". These are now permanent creative law for every video I direct, alongside sections 00–15. Full verbatim text appended at docs/DIRECTOR-CONSTITUTION.md.
+The 7 non-negotiable rules from 16–39:
+1. Think like a creative director: every scene needs a visual metaphor/idea that explains real product value, not decoration; ask whether the scene deserves to exist.
+2. Build ONE visual identity (type, geometry, material, motion, light, composition, true product colour) across the whole film; consistency without repetition.
+3. Choreograph the whole frame: cause-and-effect, momentum/velocity continuity, purposeful camera moves, layered depth, readable UI as hero, authentic cursor cause/effect.
+4. Sound identity over SFX pile: foundation/movement/interaction/impact/detail/silence; match sound weight to visual weight; no whoosh/click on everything.
+5. Test against the delivered export: frame-by-frame critique (design, motion, transitions, visuals, edit, sound, delivery) and fix the weakest part; a rendering success is not a video success.
+6. No fake UI/functionality, no random glow/purple, no flat "cards", no PowerPoint fades; every scene enters, acts, lands, exits with editorial rhythm and breathing room.
+7. SECTION 39: when the owner says "watch this edit / make mine exactly like this / make this my default editing style", reproduce the reference's actual editing language same-to-same (watch full video, time-coded deconstruction, typography/composition/animation/transitions/audio/pacing match, adapt to my footage/assets, frame-by-frame QC against reference, save style profile when told). Do NOT impose a prior style or substitute a different design; reference is the authority; new reference overrides old for that edit.
